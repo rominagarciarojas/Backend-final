@@ -14,7 +14,6 @@ export function obtenerProducto(id){
         console.log("Document data:", docSnap.data());
         res(docSnap.data())
       } else {
-        // docSnap.data() will be undefined in this case
         console.log("No such document!");
         res()
       }
@@ -35,7 +34,6 @@ export function obtenerProductos(){
         console.log("Snap completa: ", querySnapshot)
         const productos = []
         querySnapshot.forEach((doc) => {
-          // doc.data() is never undefined for query doc snapshots
           console.log(doc.id, " => ", doc.data());
           productos.push({...doc.data(), id: doc.id}) 
         });
