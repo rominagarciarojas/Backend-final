@@ -1,3 +1,4 @@
+
 import { db } from "../data/data.js";
 import { doc, getDoc, collection, getDocs, setDoc, addDoc, updateDoc, deleteDoc, } from "firebase/firestore";
 
@@ -80,3 +81,8 @@ export function eliminarProducto(id){
   )
 
 }
+
+
+
+
+
